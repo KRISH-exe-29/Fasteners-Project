@@ -1,4 +1,4 @@
-# IndoTech Hardware Automation (Fasteners)
+# Hardware Automation (Fasteners)
 
 Reads a transformer's hardware list PDF and writes the fastener schedule to Excel and PDF, with weights, so nobody has to retype bolt lists by hand.
 
@@ -56,4 +56,4 @@ Odd lengths (X25, X35, X45â€¦) are rounded up to the nearest 10 (X30, X40, X50â€
 
 ---
 
-IndoTech internal software.
+Internal software for a power transformer manufacturer.
